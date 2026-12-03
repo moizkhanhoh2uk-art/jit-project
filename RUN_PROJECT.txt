@@ -9,7 +9,7 @@ Then:
   python -m streamlit run app.py   (open http://localhost:8501)
 Do not double-click app.py. Internet is needed only to install packages.
 Exact versions used to produce results/: requirements-lock.txt and results/environment.json.
-Streamlit was not installed where results/ were produced; run the demo on your own computer
+Streamlit 1.67.0 is installed in the workspace venv that produced results/; run the demo on your own computer
 and capture the screenshots for Appendix C yourself.
 
 DEMO SCRIPT
